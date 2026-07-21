@@ -2,7 +2,7 @@ import cv
 def skip_frames(cap, movie):
 	cv.QueryFrame(cap) # why exactly do I need to skip the first one?
 	
-	# skip frames in the beginning (credits, etc), if neccessary
+		# skip frames in the beginning (credits, etc), if necessary
 	start_frame = int( movie.attrib["start_frame"] )
 	start_frame -= 1
 	print "skipping", start_frame, "frames"
