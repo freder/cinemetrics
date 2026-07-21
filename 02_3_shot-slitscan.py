@@ -25,7 +25,7 @@ def main():
 	cap = cv.CreateFileCapture(file_path)
 	cv.QueryFrame(cap)
 	
-	# skip frames in the beginning, if neccessary
+		# skip frames in the beginning, if necessary
 	start_frame = int( movie.attrib["start_frame"] )
 	for i in range(start_frame):
 		cv.QueryFrame(cap)
